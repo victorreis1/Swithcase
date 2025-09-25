@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empréstimo</title>
+</head>
+<body>
+    <script>
+        let cliente = parseInt(prompt("Digite o tipo de cliente: \n1 - Vip\n2 - Regular\n3 - Novo\n4 - Especial"))
+        if (cliente === 1) {
+            alert("Cliente Vip, Parabéns empréstimo aprovado!!!!");
+        }
+        else {
+            
+        let renda, score
+        renda = parseFloat(prompt("Digite a renda do Cliente"));
+        score = parseInt(prompt("Digite o score do cliente"));
+
+        if (score < 300 || renda < 1000) {
+            alert("Desculpe, não foi possível aprovar o empréstimo!!!!");
+        } else {
+
+            switch (cliente) {
+                case 2: 
+                     if (renda >= 2000 && score >= 600) {
+                        alert("Parabéns Empréstimo aprovado!!!!");
+        } else {
+            alert("Desculpe, não foi possível aprovar o empréstimo");
+        }
+          break;
+              case 3: 
+              if (renda >= 3000 && score >= 700) {
+                alert("Parabéns empréstimo aprovado!!!!");
+              } else {
+                alert("Desculpe, não foi possível aprovar o empréstimo");
+              }
+              break;
+              case 4: 
+              if (renda >= 5000 || score >= 800) {
+                alert("O senhor tem acesso a analise prioritaria!!!!")
+              } else{
+                alert("O senhor tem acesso a anlise comum!!!");
+              } break;
+
+              default:
+                alert("Desculpe, não foi possivel aprovar o emprestimo!!!!");
+                
+            }
+        }
+        }
+    </script>
+     
+</body>
+</html>
